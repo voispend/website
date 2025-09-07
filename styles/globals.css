@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Frosted glass */
+.glass { @apply bg-white/10 backdrop-blur-xl border border-white/20 shadow-soft; }
+
+/* Animated hero gradient */
+.hero-gradient {
+  background: linear-gradient(120deg, #10B981, #0EA5A4 60%, #22D3EE);
+  background-size: 200% 200%;
+  animation: sheen 18s ease-in-out infinite;
+}
+@keyframes sheen {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+/* Subtle dot grid overlay */
+.bg-grid {
+  background-image: radial-gradient(rgba(255,255,255,0.12) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+
+.section { @apply py-20; }
+.container { @apply mx-auto max-w-7xl px-4; }
